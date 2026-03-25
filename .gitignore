@@ -3,6 +3,7 @@
 *.7z
 *.rar
 *.tar.gz
+.vs
 
 
 ### DotnetCore template
