@@ -1,0 +1,168 @@
+{
+    "MonitoredServers": [
+        {
+            "Host": "web-dev-a.example.invalid",
+            "Port": 80,
+            "Protokoll": "HTTP",
+            "Intervall": 45,
+            "System": "Portal",
+            "Bemerkung": "Public Landing Page",
+            "Umgebung": "Server2",
+            "Typ": "Webseite"
+        },
+        {
+            "Host": "web-int-a.example.invalid",
+            "Port": 443,
+            "Protokoll": "HTTP",
+            "Intervall": 45,
+            "System": "Portal",
+            "Bemerkung": "TLS Endpoint",
+            "Umgebung": "Server2",
+            "Typ": "Webseite"
+        },
+        {
+            "Host": "api-prod-a.example.invalid",
+            "Port": 8080,
+            "Protokoll": "HTTP",
+            "Intervall": 30,
+            "System": "API",
+            "Bemerkung": "REST Health Endpoint",
+            "Umgebung": "Server2",
+            "Typ": "API"
+        },
+        {
+            "Host": "db-sql-dev.example.invalid",
+            "Port": 1433,
+            "Protokoll": "TCP",
+            "Intervall": 60,
+            "System": "CoreData",
+            "Bemerkung": "MSSQL Portcheck",
+            "Umgebung": "Server1",
+            "Typ": "Datenbank"
+        },
+        {
+            "Host": "db-pg-test.example.invalid",
+            "Port": 5432,
+            "Protokoll": "TCP",
+            "Intervall": 60,
+            "System": "Analytics",
+            "Bemerkung": "PostgreSQL Portcheck",
+            "Umgebung": "Server1",
+            "Typ": "Datenbank"
+        },
+        {
+            "Host": "fileshare-dev.example.invalid",
+            "Port": 445,
+            "Protokoll": "SMB",
+            "Intervall": 90,
+            "System": "Archiv",
+            "Bemerkung": "Windows Share",
+            "Umgebung": "Server2",
+            "Typ": "Dateifreigabe",
+            "SmbUsername": "DOMAIN\\serviceaccount",
+            "SmbPassword": "EnvVarName_WITH_SMB_PASSWORD"
+        },
+        {
+            "Host": "fileshare-prod.example.invalid",
+            "Port": 445,
+            "Protokoll": "SMB",
+            "Intervall": 90,
+            "System": "Archiv",
+            "Bemerkung": "Primary Share - with credentials",
+            "Umgebung": "Server2",
+            "Typ": "Dateifreigabe",
+            "SmbUsername": "DOMAIN\\prodadmin",
+            "SmbPassword": "EnvVarName_WITH_PROD_PASSWORD"
+        },
+        {
+            "Host": "cache-int.example.invalid",
+            "Port": 6379,
+            "Protokoll": "TCP",
+            "Intervall": 30,
+            "System": "SessionStore",
+            "Bemerkung": "Redis TCP Check",
+            "Umgebung": "Server2",
+            "Typ": "Cache"
+        },
+        {
+            "Host": "mq-test.example.invalid",
+            "Port": 5672,
+            "Protokoll": "TCP",
+            "Intervall": 30,
+            "System": "Messaging",
+            "Bemerkung": "AMQP Broker",
+            "Umgebung": "Server2",
+            "Typ": "Queue"
+        },
+        {
+            "Host": "gateway-dev.example.invalid",
+            "Protokoll": "ICMP",
+            "Intervall": 20,
+            "System": "Netzwerk",
+            "Bemerkung": "Gateway Reachability",
+            "Umgebung": "Server2",
+            "Typ": "Infrastruktur"
+        },
+        {
+            "Host": "gateway-prod.example.invalid",
+            "Protokoll": "ICMP",
+            "Intervall": 20,
+            "System": "Netzwerk",
+            "Bemerkung": "Core Router Ping",
+            "Umgebung": "Server2",
+            "Typ": "Infrastruktur"
+        },
+        {
+            "Host": "legacy-unknown-a.example.invalid",
+            "Port": 12345,
+            "Protokoll": "TCP",
+            "Intervall": 120,
+            "System": "Legacy",
+            "Bemerkung": "Unclassified Legacy Service",
+            "Umgebung": "Server1",
+            "Typ": "Unbekannt"
+        },
+        {
+            "Host": "legacy-unknown-b.example.invalid",
+            "Protokoll": "ICMP",
+            "Intervall": 120,
+            "System": "Legacy",
+            "Bemerkung": "Fallback Reachability",
+            "Umgebung": "Server1",
+            "Typ": "Unbekannt"
+        },
+        {
+            "Host": "192.0.2.10",
+            "Port": 80,
+            "Protokoll": "HTTP",
+            "Intervall": 50,
+            "System": "Synthetic",
+            "Bemerkung": "RFC5737 Test IP",
+            "Umgebung": "Server1",
+            "Typ": "Webseite"
+        },
+        {
+            "Host": "198.51.100.24",
+            "Port": 1433,
+            "Protokoll": "TCP",
+            "Intervall": 50,
+            "System": "Synthetic",
+            "Bemerkung": "RFC5737 Test IP",
+            "Umgebung": "Server1",
+            "Typ": "Datenbank"
+        },
+        {
+            "Host": "203.0.113.42",
+            "Protokoll": "ICMP",
+            "Intervall": 50,
+            "System": "Synthetic",
+            "Bemerkung": "RFC5737 Test IP",
+            "Umgebung": "Server1",
+            "Typ": "Unbekannt"
+        }
+    ],
+    "ApplicationServer": {
+        "Host": "localhost",
+        "Port": 9092
+    }
+}
